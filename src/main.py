@@ -169,6 +169,7 @@ def main_map_layout():
                     html.Li("Brown  — flow stable or decreasing (≤ 0%)", style={"color": "white"}),
                     html.Li("Blue  — rising moderately (0% to 25%)", style={"color": "white"}),
                     html.Li("Red  — sharp rise (> 25%)", style={"color": "white"}),
+                    html.Li("Gray  — missing data", style={"color": "white"}),
                 ], style={"fontSize": "13px"}),
                 html.Br(),
                 html.P("Flow in cubic feet per second (cfs):", style={"marginBottom": "4px", "color": "white"}),
@@ -358,7 +359,7 @@ def display_page(pathname):
                 },
                 children=[
                     html.Button(
-                        "Download 6h Graph (PNG)",
+                        "Download Graph (PNG)",
                         id="download-graph-btn",
                         n_clicks=0,
                         style={"padding": "10px 20px", "fontSize": "16px", "cursor": "pointer"}
